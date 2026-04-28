@@ -1,0 +1,1 @@
+To-Do List is a simple web app that helps users organize tasks by adding, editing, and deleting items. It improves productivity with an easy-to-use interface for managing daily activities and keeping track of pending work.
